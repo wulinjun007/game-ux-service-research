@@ -500,8 +500,8 @@ href="https://docs.langchain.com/oss/javascript/langgraph/thinking-in-langgraph"
 <p>本机 2026-12-13 环境检查：<code>node --version</code> =
 v22.12.0；<code>ollama list</code> 有 qwen3:4b 等模型；Docker CLI 存在但
 <code>docker info</code> 无法连接
-daemon。此子任务未启动任何项目或更改环境，尚无前 3
-项的实测耗时、模型、交接或人工修改记录。请以本次项目主任务的实际测试结果为准。</p>
+daemon。没有成功启动任何候选项目，尚无前 3
+项的样题实测耗时、模型、交接或人工修改记录。请以本次项目主任务的实际测试结果为准。</p>
 <h2
 id="中文业务检索补充候选不计入上述工作台排名">中文业务检索补充（候选，不计入上述工作台排名）</h2>
 <ul>
@@ -545,9 +545,5 @@ v22.12.0。为避免修改现有环境，设置独立 HOME、npm
 <code>work/flowise-attempt.log</code>，隔离工作目录保留在
 <code>work/flowise-test</code>（约 440MB）。Docker daemon
 检查失败也仅说明当前不可连接，不能推断其未安装。</p>
-<p><strong>Flowise 隔离安装尝试：</strong> npm 最新 Flowise 3.1.4 要求
-Node ^24，本机默认 Node 22；在隔离目录尝试安装 Flowise 和 Node
-24，约两分钟后依赖仍在解析、临时目录约 440 MB，因限时主动中断（退出码
-130）。应用未启动，因此不代表安装失败，也没有统一样题结果。</p>
 </body>
 </html>
