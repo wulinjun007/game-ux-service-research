@@ -533,5 +533,21 @@ href="baseline-result.json">原始响应</a>。人工只检查输出，无修订
 显示包缺失；Langflow 没有预装，<code>pip show langflow</code>
 无结果；Dify 需要的 Docker daemon
 无法连接。上述为环境检查，不等于完整安装与运行尝试；远程模型、交接、重试、人工退回、数据去重和费用均未验证。</p>
+<h3 id="flowise-实际试跑尝试2026-12-13">Flowise
+实际试跑尝试（2026-12-13）</h3>
+<p>官方 npm 包 <code>flowise@3.1.4</code> 的 <code>engines.node</code>
+是 <code>^24</code>；本机默认 Node 为
+v22.12.0。为避免修改现有环境，设置独立 HOME、npm
+缓存和项目内安装前缀，尝试安装 Flowise 及 Node 24。约 2
+分钟时，安装仍在拉取和解析大量依赖，npm 调试日志已超过 4000
+行；为了限定耗时，主动中断安装，进程退出码
+130。这不是安装器报错，也不是应用运行失败的证据。应用没有启动，未执行样题，模型调用、人工审查、重试和恢复均未验证。日志保存在
+<code>work/flowise-attempt.log</code>，隔离工作目录保留在
+<code>work/flowise-test</code>（约 440MB）。Docker daemon
+检查失败也仅说明当前不可连接，不能推断其未安装。</p>
+<p><strong>Flowise 隔离安装尝试：</strong> npm 最新 Flowise 3.1.4 要求
+Node ^24，本机默认 Node 22；在隔离目录尝试安装 Flowise 和 Node
+24，约两分钟后依赖仍在解析、临时目录约 440 MB，因限时主动中断（退出码
+130）。应用未启动，因此不代表安装失败，也没有统一样题结果。</p>
 </body>
 </html>
