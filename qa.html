@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>交付验收记录</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="report.css" />
+</head>
+<body>
+<a class="back" href="index.html">← 返回工作台</a>
+<header id="title-block-header">
+<h1 class="title">交付验收记录</h1>
+</header>
+<h1 id="任务约定与验收记录">任务约定与验收记录</h1>
+<p>日期：2026-12-13；主题来自用户提供的“游戏 UX / HMI
+服务与求职陪跑”图片。用途是建立可追溯的研究、需求重写与初期行动工作台。现有
+UX Review Studio 与 Game UX / HMI Atlas
+是相关项目，是否是用户认可的基线未确认；没有覆盖或修改原项目。对外网站不含用户提供的私人作品集、岗位材料或客户记录。新增费用：未发生已知付费；模型
+Token 用量：无法从本会话完整计量。</p>
+<table>
+<thead>
+<tr>
+<th>要求</th>
+<th>检查与结果</th>
+<th>局限</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>领域原始材料、方法与重写需求</td>
+<td>研究正文列出一手素材、方法、判断和完整重写，引用官方文档</td>
+<td>无授权作品集与真实客户原件，尚无项目/市场实证</td>
+</tr>
+<tr>
+<td>GitHub 当次原榜</td>
+<td>2026-12-13 <code>ai agent workflow</code> 仓库搜索按 Star
+降序，榜单及20个链接在工作台研究；使用 Star 只是候选池</td>
+<td>GitHub 排序和结果动态变化，不能视为品质排名</td>
+</tr>
+<tr>
+<td>业务初筛及排序</td>
+<td>11个通用工作台/框架与1个业务技能，各项分数、版本、描述和边界已公开</td>
+<td>主观初筛，非客观精度；不足20个合格工作台，不凑数</td>
+</tr>
+<tr>
+<td>每项目图和命令</td>
+<td>正文为12项提供中文机制文字示意、起步指令及来源</td>
+<td>不是项目真实界面截图；部分命令只安装/下载，尚不能交付统一样题，未达到逐项完整可执行试跑的要求</td>
+</tr>
+<tr>
+<td>统一样题与本地模型</td>
+<td>一份虚构样本、脚本和 qwen3:4b 原始结果；29.03
+秒的一次输出截断且事实分层失败</td>
+<td>这是单模型失败基线，无法证明多模型或跨项目比较</td>
+</tr>
+<tr>
+<td>前三工作台、远端模型、交接和恢复</td>
+<td>Docker daemon 不可用；Flowise、Langflow 原未安装；见正文更新</td>
+<td>全链路未通过；检查点、幂等和保留产物属于设计待验</td>
+</tr>
+<tr>
+<td>关键内容、风险和思维模型</td>
+<td>页面和正文覆盖服务实验、求职、第一性原理、认知偏差、AI
+局限和停止条件</td>
+<td>没有真实客户、交易或招聘方验证；思维模型不是事实证据</td>
+</tr>
+<tr>
+<td>100倍性能研究</td>
+<td>指出系统与基线缺失，列出测量与验证输入</td>
+<td>未调查未指明的代码或性能数据，无法承诺100倍</td>
+</tr>
+<tr>
+<td>浏览器和部署</td>
+<td>主页面原型已测试路径切换、清单保存及清除；接入后的验证与线上发布以最终报告为准</td>
+<td>无真实客户测试；无独立安全或无障碍审计</td>
+</tr>
+</tbody>
+</table>
+<p>个人标准：拿得到（通过，已生成静态页面和研究文档）；看得懂（内部自检通过，真实读者未测）；查得到（列来源和不确定性，外部事实并非全部独立复核）；接得上（保留现有站，源码与可编辑文本可获得）；验过了（单模型失败已记录，工作台与远程协作未验证）。</p>
+</body>
+</html>

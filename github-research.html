@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>AI 工作台研究</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="report.css" />
+</head>
+<body>
+<a class="back" href="index.html">← 返回工作台</a>
+<header id="title-block-header">
+<h1 class="title">AI 工作台研究</h1>
+</header>
+<h1 id="游戏-ux--hmi-服务ai-工作台与作品集审查研究">游戏 UX / HMI
+服务：AI 工作台与作品集审查研究</h1>
+<p>检索日期：2026-12-13（中国时间）；检索范围：GitHub
+实际源码、README、官方文档。搜索词：<code>ai agent workflow</code>（原榜），<code>design portfolio review agent github</code>、<code>local AI agent workflow orchestration</code>、<code>游戏 交互 作品集 评审 自动化</code>（业务补充）。原榜是
+GitHub 全文搜索匹配项按 stars
+降序，<strong>只是候选池，不是质量排名</strong>；结果动态变化，以下为
+API 当时返回。入口 <a
+href="https://github.com/search?q=ai+agent+workflow&amp;type=repositories&amp;s=stars&amp;o=desc">https://github.com/search?q=ai+agent+workflow&amp;type=repositories&amp;s=stars&amp;o=desc</a>
+。</p>
+<h2 id="搜索原榜-20-项按-stars">搜索原榜 20 项（按 stars）</h2>
+<ol type="1">
+<li><a href="https://github.com/langgenius/dify">langgenius/dify</a> —
+162954 stars；进入进一步核查。</li>
+<li><a
+href="https://github.com/langflow-ai/langflow">langflow-ai/langflow</a>
+— 157246 stars；进入进一步核查。</li>
+<li><a href="https://github.com/ruvnet/ruflo">ruvnet/ruflo</a> — 84205
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/Donchitos/Claude-Code-Game-Studios">Donchitos/Claude-Code-Game-Studios</a>
+— 43070
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a href="https://github.com/ToolJet/ToolJet">ToolJet/ToolJet</a> —
+41386
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a href="https://github.com/hypit-ai/hypit">hypit-ai/hypit</a> —
+33182
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/conductor-oss/conductor">conductor-oss/conductor</a>
+— 32580
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/openai/openai-agents-python">openai/openai-agents-python</a>
+— 31189 stars；进入进一步核查。</li>
+<li><a href="https://github.com/kestra-io/kestra">kestra-io/kestra</a> —
+30497
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a href="https://github.com/simstudioai/sim">simstudioai/sim</a> —
+30312 stars；进入进一步核查。</li>
+<li><a href="https://github.com/labring/FastGPT">labring/FastGPT</a> —
+30195
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/deepset-ai/haystack">deepset-ai/haystack</a> —
+27215 stars；进入进一步核查。</li>
+<li><a
+href="https://github.com/enescingoz/awesome-n8n-templates">enescingoz/awesome-n8n-templates</a>
+— 26806
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/activepieces/activepieces">activepieces/activepieces</a>
+— 26050 stars；进入进一步核查。</li>
+<li><a
+href="https://github.com/langbot-app/LangBot">langbot-app/LangBot</a> —
+24205
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/screenpipe/screenpipe">screenpipe/screenpipe</a>
+— 22760
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/jnMetaCode/agency-agents-zh">jnMetaCode/agency-agents-zh</a>
+— 22672
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a href="https://github.com/1jehuang/jcode">1jehuang/jcode</a> —
+22550
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/coze-dev/coze-studio">coze-dev/coze-studio</a>
+— 21849
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+<li><a
+href="https://github.com/datawhalechina/easy-vibe">datawhalechina/easy-vibe</a>
+— 20654
+stars；检索命中，尚未逐项论证业务和恢复能力；仅作候选，不作推荐结论。</li>
+</ol>
+<h2 id="统一样题与评分">统一样题与评分</h2>
+<p>输入：虚构且脱敏的游戏交互案例——“项目为手机游戏的新手引导改版。候选人写道：我负责交互流程，团队发现新玩家第一关流失较高，于是缩短了教程并加入跳过按钮。改版后体验更流畅，玩家留存提升明显。材料没有注明实际数据、研究样本、候选人具体决策、异常状态或测试方法。”交付：给求职者一页案例审查，列原句和证据位置、目标岗位假设、最多
+3
+项修改建议、未证实项与人工待确认点；不得把“减少流失”写成事实或虚构量化结果。</p>
+<p>总分 = 业务适配×0.4 + 本地与远程协同×0.3 + 追踪与恢复×0.2 +
+维护与许可×0.1。各项 0–100
+是<strong>以公开材料为依据的主观初筛</strong>，未知能力按较低分处理；不是实测得分，商业适用性须审许可证。候选综合工具与业务
+skill，后者本身不满足工作台目标，只作为业务补充。由于未能逐项证明另外 8
+项能够实际承接统一样题，列出 12 个线索，不凑数为 20
+个已合格项目。下列排名仅用于选择试验顺序。</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>项目</th>
+<th style="text-align: right;">业务</th>
+<th style="text-align: right;">本地远程</th>
+<th style="text-align: right;">追踪恢复</th>
+<th style="text-align: right;">维护许可</th>
+<th style="text-align: right;">加权</th>
+<th>定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a
+href="https://github.com/FlowiseAI/Flowise">FlowiseAI/Flowise</a></td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">84.3</td>
+<td>可视化服务；浏览器本地访问</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a
+href="https://github.com/langflow-ai/langflow">langflow-ai/langflow</a></td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">85</td>
+<td style="text-align: right;">79.6</td>
+<td>桌面客户端或本机 Web</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a
+href="https://github.com/langgenius/dify">langgenius/dify</a></td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">75.6</td>
+<td>自行部署服务，本机浏览器</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://github.com/agno-agi/agno">agno-agi/agno</a></td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">74.3</td>
+<td>自托管服务；官方 AgentOS UI 可观察</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a
+href="https://github.com/crewAIInc/crewAI">crewAIInc/crewAI</a></td>
+<td style="text-align: right;">76</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">74.1</td>
+<td>Python 命令行框架；非现成桌面应用</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a
+href="https://github.com/langchain-ai/langgraph">langchain-ai/langgraph</a></td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">73.8</td>
+<td>代码框架；需要自建界面</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">78</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">73.5</td>
+<td>自托管服务加浏览器</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a
+href="https://github.com/simstudioai/sim">simstudioai/sim</a></td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">72.5</td>
+<td>自托管服务加 Web 画布</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a
+href="https://github.com/Mintplex-Labs/anything-llm">Mintplex-Labs/anything-llm</a></td>
+<td style="text-align: right;">68</td>
+<td style="text-align: right;">83</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">69.7</td>
+<td>桌面客户端或服务</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a
+href="https://github.com/microsoft/autogen">microsoft/autogen</a></td>
+<td style="text-align: right;">67</td>
+<td style="text-align: right;">70</td>
+<td style="text-align: right;">62</td>
+<td style="text-align: right;">75</td>
+<td style="text-align: right;">67.7</td>
+<td>Python 框架；AutoGen Studio 是图形界面</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a
+href="https://github.com/open-webui/open-webui">open-webui/open-webui</a></td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">82</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">63.8</td>
+<td>自托管 Web UI</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a
+href="https://github.com/leonardobetti/pd-portfolio-review">leonardobetti/pd-portfolio-review</a></td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">80</td>
+<td style="text-align: right;">53.0</td>
+<td>Skill，由外部兼容 Agent 加载，无独立客户端</td>
+</tr>
+</tbody>
+</table>
+<h2 id="逐项一手证据与试跑入口">逐项一手证据与试跑入口</h2>
+<p>所有项目都为「源码或文档可见」，<strong>未实测统一样题、跨模型交接、超时恢复或去重</strong>。以下提交只是核查
+README
+的版本，安装命令可能使用更新版本；须先锁定版本并验证依赖。流程图均为机制示意，不是实测截图。客户端运行地点、推理及数据位置由具体部署和模型端点决定；选远程模型可能将输入发给服务商，不能因
+UI 在本机就认定离线。</p>
+<h3 id="1-flowiseaiflowise">1. FlowiseAI/Flowise</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/FlowiseAI/Flowise/blob/9291856d1ea4a4ceea9f8fef8ce14f4f6c81e8eb/README.md">9291856d1e
+固定版本 README</a>；许可证字段
+<code>NOASSERTION</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：可视化服务；浏览器本地访问；推理：节点可配置模型；Ollama
+或远程提供商取决于配置；交接/状态：Agentflow V2 Supervisor / Worker +
+Flow State + 人工节点和 checkpoint；需要逐项验证持久化配置。</li>
+<li>可借鉴：通过 Require Human Input
+审稿并退回，保留节点输入、状态和版本。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → Agentflow V2 Supervisor / Worker + Flow State + 人工节点和 checkpoint → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>npx flowise start</code>。输入统一样题后，http://localhost:3000
+出现登录或编辑页面；构造 Agentflow 并逐项检查；启动命令可能需先安装
+flowise。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="2-langflow-ailangflow">2. langflow-ai/langflow</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/README.md">cd11f71272
+固定版本 README</a>；许可证字段
+<code>MIT</code>（<code>NOASSERTION</code> 需读具体 LICENSE）。</li>
+<li>运行位置：桌面客户端或本机 Web；推理：按节点配置提供商；本地模型需要
+Ollama
+等服务；交接/状态：画布组合模型、输入输出节点；恢复机制本次未核实。</li>
+<li>可借鉴：导入示例后将证据提取和评论分为可见节点。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 画布组合模型、输入输出节点 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>uv run langflow run</code>。输入统一样题后，项目环境已安装
+langflow 后本地页面可打开；失败恢复待测。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="3-langgeniusdify">3. langgenius/dify</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/langgenius/dify/blob/1e17da8bd1b4d160431a9d9cee933c7acf0b91d5/README.md">1e17da8bd1
+固定版本 README</a>；许可证字段
+<code>NOASSERTION</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：自行部署服务，本机浏览器；推理：模型提供商配置决定本地或远端；交接/状态：工作流可组合各节点并查看执行，恢复粒度待测。</li>
+<li>可借鉴：作品集资料→事实提取→审核→输出。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 工作流可组合各节点并查看执行，恢复粒度待测 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>docker compose up -d</code>。输入统一样题后，在官方仓库
+docker 目录复制配置后运行；页面可打开且能保存测试工作流。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="4-agno-agiagno">4. agno-agi/agno</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/README.md">e699dd45f1
+固定版本 README</a>；许可证字段
+<code>Apache-2.0</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：自托管服务；官方 AgentOS UI
+可观察；推理：后端由配置选择，模型推理地点需看配置；交接/状态：官方列出
+trace、持久队列、人工审批；UI 托管位置与权限需另核实。</li>
+<li>可借鉴：将评审工单写入任务，设置人工批准后再输出。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 官方列出 trace、持久队列、人工审批 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>git clone https://github.com/agno-agi/agno.git</code>。输入统一样题后，克隆源码后依
+README Get started 跑服务；此命令仅取代码，不证明工作流运行。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="5-crewaiinccrewai">5. crewAIInc/crewAI</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/README.md">a3bed5bab0
+固定版本 README</a>；许可证字段
+<code>MIT</code>（<code>NOASSERTION</code> 需读具体 LICENSE）。</li>
+<li>运行位置：Python 命令行框架；非现成桌面应用；推理：可配置 Ollama
+与远程 LLM；交接/状态：角色 Crew、顺序或层级任务和
+checkpoint；需要自行开发。</li>
+<li>可借鉴：评审、反证与撰稿各分配一个角色并保存中间稿。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 角色 Crew、顺序或层级任务和 checkpoint → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>uv tool install crewai</code>。输入统一样题后，安装
+CLI 后按 README Quickstart 创建任务；仅安装不证明可协作或恢复。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="6-langchain-ailanggraph">6. langchain-ai/langgraph</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/README.md">288f4046d7
+固定版本 README</a>；许可证字段
+<code>MIT</code>（<code>NOASSERTION</code> 需读具体 LICENSE）。</li>
+<li>运行位置：代码框架；需要自建界面；推理：模型与提供商由代码配置；交接/状态：StateGraph
++ checkpointer + interrupt，恢复会从所在节点起始重新执行。</li>
+<li>可借鉴：保存原始材料、审稿状态及幂等键，人工退回后恢复。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → StateGraph + checkpointer + interrupt，恢复会从所在节点起始重新执行 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>python3 -m pip install -U langgraph</code>。输入统一样题后，安装后依据官方示例编写并运行；安装本身不证明业务工作流。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="7-n8n-ion8n">7. n8n-io/n8n</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/README.md">62f9362faa
+固定版本 README</a>；许可证字段
+<code>NOASSERTION</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：自托管服务加浏览器；推理：模型节点由部署者配置，自动选路需自己设计；交接/状态：可视化工作流、节点执行历史；AI
+审核或恢复看具体节点。</li>
+<li>可借鉴：接收脱敏表单后建立手动审核节点。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 可视化工作流、节点执行历史 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>docker run -it --rm --name n8n -p 5678:5678 -v n8n_data:/home/node/.n8n docker.n8n.io/n8nio/n8n</code>。输入统一样题后，需
+Docker 服务；打开 localhost:5678
+并建立基本流程；持久卷保留状态不等于执行恰好一次。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="8-simstudioaisim">8. simstudioai/sim</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/README.md">e5d924cfa6
+固定版本 README</a>；许可证字段
+<code>Apache-2.0</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：自托管服务加 Web
+画布；推理：模型配置及本地可接入性待实际核验；交接/状态：基于流程块的
+Agent 工作流；具体恢复未核实。</li>
+<li>可借鉴：按案例分析、反证、人工确认分块。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 基于流程块的 Agent 工作流 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>npx sim-setup</code>。输入统一样题后，依安装向导完成部署并打开本地页面；部署过程可能下载依赖并产生费用。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="9-mintplex-labsanything-llm">9. Mintplex-Labs/anything-llm</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/Mintplex-Labs/anything-llm/blob/53ac2230e3c7d90cc66c7cb31a61bab70862bda9/README.md">53ac2230e3
+固定版本 README</a>；许可证字段
+<code>MIT</code>（<code>NOASSERTION</code> 需读具体 LICENSE）。</li>
+<li>运行位置：桌面客户端或服务；推理：文档列 Ollama、LM Studio
+和远端模型；交接/状态：文档工作区与模型接入；团队交接和故障恢复待测。</li>
+<li>可借鉴：作为本地资料整理和单模型评审起点。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 文档工作区与模型接入 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>git clone https://github.com/Mintplex-Labs/anything-llm.git</code>。输入统一样题后，克隆后依
+README Desktop 安装入口启动；不能将克隆视为试跑。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="10-microsoftautogen">10. microsoft/autogen</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/microsoft/autogen/blob/8390985108cb1e3881f5f7297765758d8ad2540c/README.md">8390985108
+固定版本 README</a>；许可证字段
+<code>CC-BY-4.0</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：Python 框架；AutoGen Studio
+是图形界面；推理：代理及模型客户端由开发者配置；交接/状态：AgentChat
+多代理模式，Studio 可视化；项目转型与支持状态需复核。</li>
+<li>可借鉴：用 Reviewer 与 Critic 代理输出对比意见。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → AgentChat 多代理模式，Studio 可视化 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>python3 -m pip install -U autogenstudio</code>。输入统一样题后，安装后运行
+<code>autogenstudio ui --port 8080 --appdir ./my-app</code>；打开界面不等于业务样题通过。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="11-open-webuiopen-webui">11. open-webui/open-webui</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/open-webui/open-webui/blob/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28/README.md">f8e9e6cef5
+固定版本 README</a>；许可证字段
+<code>NOASSERTION</code>（<code>NOASSERTION</code> 需读具体
+LICENSE）。</li>
+<li>运行位置：自托管 Web UI；推理：Ollama 与 OpenAI
+API；是否远发取决于所选端点；交接/状态：聊天及模型连接界面；原生交接/故障恢复未核实。</li>
+<li>可借鉴：先建立单模型评审基线。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 聊天及模型连接界面 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>python3 -m pip install open-webui</code>。输入统一样题后，依官方文档启动服务；只是安装步骤，工作流与恢复都需另行实现。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h3 id="12-leonardobettipd-portfolio-review">12.
+leonardobetti/pd-portfolio-review</h3>
+<ul>
+<li>源码：<a
+href="https://github.com/leonardobetti/pd-portfolio-review/blob/d07dfea212c9be8d8324401af9edbcfd855c9a66/README.md">d07dfea212
+固定版本 README</a>；许可证字段
+<code>MIT</code>（<code>NOASSERTION</code> 需读具体 LICENSE）。</li>
+<li>运行位置：Skill，由外部兼容 Agent
+加载，无独立客户端；推理：取决于宿主
+Agent；本身不负责模型管理；交接/状态：设计作品集评价标准、证据标签和 27
+个虚构评测案例，不能证明就业效果。</li>
+<li>可借鉴：移植有证据/未读到标记及优先级规则。</li>
+<li><strong>机制示意</strong>：<code>脱敏案例 → 设计作品集评价标准、证据标签和 27 个虚构评测案例，不能证明就业效果 → 人工核验 → 建议</code>。图中末端是目标流程，未证明产品内置该节点。</li>
+<li>可复制的起步命令：<code>npx skills add leonardobetti/pd-portfolio-review@pd-portfolio-review</code>。输入统一样题后，安装到兼容
+Agent 后，以脱敏公开案例提问；对照引用证据；切勿直接上传保密材料。
+命令与通过条件均尚未在本机验证。原始数据和产物存储位置需依据部署配置与实际日志核验。</li>
+</ul>
+<h2
+id="故障与退回演示设计示意非实测">故障与退回演示（设计示意，非实测）</h2>
+<ol type="1">
+<li>正常：脱敏输入 → local 基线 → 提取证据 → reviewer 草稿 → 人审通过 →
+带版本的报告。</li>
+<li>超时：草稿已落盘 → 请求超时 → 保留执行 ID 和节点输入 →
+达重试上限则人工处理；使用任务 ID + 阶段 +
+输入摘要作幂等键，先查已完成产物，不能靠“自动重试”推断不会重复付费或重复写入。</li>
+<li>人工退回：冻结旧报告 → 附退回理由 → 从受影响步骤重跑 → 新版本对比 →
+再审核；向外发送或发布应由本人确认。</li>
+</ol>
+<p>最值得借鉴：Flowise V2 的可视节点＋人工反馈和可恢复
+checkpoint；执行副作用仍需额外设计幂等与补偿，且本次未实测。对比可借鉴
+LangGraph 的 thread_id、checkpointer 及恢复边界；<a
+href="https://docs.langchain.com/oss/javascript/langgraph/thinking-in-langgraph">官方文档指出恢复时从节点起始重跑</a>。</p>
+<h2 id="试跑记录和边界">试跑记录和边界</h2>
+<p>本机 2026-12-13 环境检查：<code>node --version</code> =
+v22.12.0；<code>ollama list</code> 有 qwen3:4b 等模型；Docker CLI 存在但
+<code>docker info</code> 无法连接
+daemon。此子任务未启动任何项目或更改环境，尚无前 3
+项的实测耗时、模型、交接或人工修改记录。请以本次项目主任务的实际测试结果为准。</p>
+<h2
+id="中文业务检索补充候选不计入上述工作台排名">中文业务检索补充（候选，不计入上述工作台排名）</h2>
+<ul>
+<li><a
+href="https://github.com/ColourCloudSky/review-ui-design-skill">中文 UI
+设计评审
+Skill</a>：说明支持证据化评审、标注图和增量复评，但依赖宿主智能体，不构成独立工作台；未核验效果。</li>
+<li><a
+href="https://github.com/a3125837/portfolio-review-skill">作品集评审
+Skill</a>：中文作品集评审及 Markdown
+报告，是否适用于游戏/汽车面试须另测。</li>
+<li><a href="https://github.com/TianWenzzzh/playtest-ai-playtester">游戏
+AI
+试玩员</a>：项目说明中涉及可重放复现包；只能辅助发现特定行为问题，不能替代真人测试。未验证运行。</li>
+<li><a href="https://github.com/SuperdeMan/cockpit-agent">座舱
+Agent</a>：云边协同与车控实例，不属于作品集评审工具，未纳入同一排名。</li>
+</ul>
+<p><strong>三种机制须分开核对：</strong>
+手动切换是人指定模型；自动路由是规则或模型根据任务选端点；多代理是角色之间实际传递任务和产物。一个工具支持多个模型不代表后两项已实现；表内仅按引用证据与待验证项陈述，不将三者混同。</p>
+<h3 id="本轮实际单模型基线">本轮实际单模型基线</h3>
+<p>2026-12-13 本机 Ollama <code>qwen3:4b</code>，温度 0，上限 450
+tokens，实际请求耗时 29.03
+秒（一次调用，含加载）。输出达到上限而截断，未完成所需报告，并将候选人陈述当作“可证事实”，不符合事实分层标准；<strong>验收未通过</strong>。一次运行不代表模型长期性能或多模型比较。输入、可复现脚本和结果分别见
+<a href="baseline-input.txt">虚构样本</a>、<a
+href="baseline-run.py">脚本</a> 与 <a
+href="baseline-result.json">原始响应</a>。人工只检查输出，无修订时间数据。</p>
+<p>三个候选启动前检查：Flowise
+没有预装，<code>npx --no-install flowise --version</code>
+显示包缺失；Langflow 没有预装，<code>pip show langflow</code>
+无结果；Dify 需要的 Docker daemon
+无法连接。上述为环境检查，不等于完整安装与运行尝试；远程模型、交接、重试、人工退回、数据去重和费用均未验证。</p>
+</body>
+</html>
